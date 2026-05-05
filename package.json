@@ -1,0 +1,11 @@
+{
+  "name": "examen-05",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "jest --watch",
+    "test:run": "jest"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}

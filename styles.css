@@ -1,0 +1,113 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #1a1a2e;
+  color: #eee;
+  min-height: 100vh;
+}
+
+header {
+  background: #e63946;
+  padding: 20px 32px;
+  color: white;
+}
+
+main {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+form {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+
+label {
+  font-weight: bold;
+  color: #f4d03f;
+}
+
+select {
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: 1px solid #444;
+  background: #16213e;
+  color: white;
+  font-size: 1rem;
+}
+
+button {
+  background: #e63946;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 28px;
+}
+
+#galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.card-pokemon {
+  background: #16213e;
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+}
+
+.card-pokemon img {
+  width: 80px;
+  height: 80px;
+  image-rendering: pixelated;
+}
+
+.card-pokemon h3 {
+  color: #f4d03f;
+  text-transform: capitalize;
+  font-size: 0.9rem;
+  margin-top: 8px;
+}
+
+.badge-tipo {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 0.7rem;
+  margin-top: 6px;
+  font-weight: bold;
+}
+
+.tipo-fuego {
+  background: #c0392b;
+  color: white;
+}
+.tipo-agua {
+  background: #2980b9;
+  color: white;
+}
+.tipo-planta {
+  background: #27ae60;
+  color: white;
+}
+.tipo-electrico {
+  background: #f39c12;
+  color: black;
+}
+.tipo-psiquico {
+  background: #8e44ad;
+  color: white;
+}
